@@ -15,6 +15,9 @@ cerberax|Cerberax|🐺|6000|9000|14000|Fantastic Tames
 enigmasaur|Enigmasaur|🦎|5000|8000|12000|Fantastic Tames
 burrowbuck|Burrowbuck|🐇|2500|4000|7000|Fantastic Tames
 octopus|Palaeoctopus|🐙|5000|8000|12000|Tides of Fortune
+tidepup|Tidepup|🐶|2000|4000|7000|Tides of Fortune
+deinotherium|Deinotherium|🐘|3000|5000|9000
+megaraptor|Megaraptor|🦖|3000|5000|9000
 conca|Concavenator|🦖|3000|5000|9000
 concax|X-Concavenator|🦖|3500|5500|9500
 boaratos|Boaratos|🐗|4000|7000|11000
