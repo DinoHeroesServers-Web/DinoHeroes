@@ -2,6 +2,11 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
+<script>
+// Portada antigua: lleva siempre a la web actual
+var destino = "https://www.dinoheroesservers.com/ark" + location.hash;
+try { window.top.location.href = destino; } catch (e) { location.replace(destino); }
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>DinoHeroes — ARK Survival Ascended PVE</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
