@@ -19,7 +19,7 @@ pyraxus|Pyraxus|🐉|7000|10000|15000|Dragontopia
 khoron|Khoron|🐉|8000|12000|18000|Dragontopia
 xeranox|Xeranox|🐉|8000|12000|18000|Dragontopia
 gargantar|Gargantar|🐉|8000|12000|18000|Dragontopia
-umbra|Umbra|🐉|6000|9000|14000|Dragontopia
+umbra|Umbra (Sombreado)|🐉|6000|9000|14000|Dragontopia
 lumina|Lumina|🐉|6000|9000|14000|Dragontopia
 qilin|Qilin|🐉|5000|8000|12000|Dragontopia
 zuffin|Zuffin|🐉|2500|4000|7000|Dragontopia
@@ -112,7 +112,7 @@ parrot|Parrot|🦜|1500|3000|5000
     card.dataset.tags = dlc ? "dlc" : "";
     card.innerHTML =
       `<div class="dino-name">${icono} ${nombre}${dlc ? ` <span class="dlc-badge">${dlc}</span>` : ""}${aviso ? ` <span class="dlc-badge" style="color:#ffb74d;background:rgba(255,183,77,.15);border-color:rgba(255,183,77,.4)">${aviso}</span>` : ""}</div><div class="dino-variants">` +
-      variante("♀", 225, p225, id + "_f") + variante("♂", 225, p225, id + "_m") +
+      (id === "umbra" ? "" : variante("♀", 225, p225, id + "_f")) + (id === "lumina" ? "" : variante("♂", 225, p225, id + "_m")) + // Umbra siempre es macho y Lumina hembra
       variante("⚪✂️", 600, p600, id + "_600") + variante("⚪✂️", 1200, p1200, id + "_1200") + "</div>";
     ordenado(sec.querySelector(".dinos-grid"), card, ".dino-card", "name");
   });
