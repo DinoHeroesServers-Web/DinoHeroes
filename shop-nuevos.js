@@ -33,7 +33,7 @@ megaraptor|Megaraptor|🦖|3000|5000|9000
 conca|Concavenator|🦖|3000|5000|9000
 concax|X-Concavenator|🦖|3500|5500|9500
 boaratos|Boaratos|🐗|4000|7000|11000
-shasta|Shastasaurus|🐋|5000|8000|12000
+shasta|Shastasaurus|🐋|5000|8000|12000||Sin montura
 bary|Baryonyx|🦖|3000|5000|9000
 cerato|Ceratosaurus|🦖|3000|5000|9000
 archelon|Archelon|🐢|3000|5000|9000
@@ -95,7 +95,7 @@ parrot|Parrot|🦜|1500|3000|5000
   }
 
   NUEVOS.trim().split("\n").forEach(linea => {
-    const [id, nombre, icono, p225, p600, p1200, dlc] = linea.split("|");
+    const [id, nombre, icono, p225, p600, p1200, dlc, aviso] = linea.split("|");
     const clave = nombre.startsWith("X-") ? nombre.slice(2) + " x" : nombre;
     const letra = clave[0].toUpperCase();
     let sec = caja.querySelector(`.letter-section[data-letter="${letra}"]`);
@@ -111,13 +111,13 @@ parrot|Parrot|🦜|1500|3000|5000
     card.dataset.name = clave.toLowerCase();
     card.dataset.tags = dlc ? "dlc" : "";
     card.innerHTML =
-      `<div class="dino-name">${icono} ${nombre}${dlc ? ` <span class="dlc-badge">${dlc}</span>` : ""}</div><div class="dino-variants">` +
+      `<div class="dino-name">${icono} ${nombre}${dlc ? ` <span class="dlc-badge">${dlc}</span>` : ""}${aviso ? ` <span class="dlc-badge" style="color:#ffb74d;background:rgba(255,183,77,.15);border-color:rgba(255,183,77,.4)">${aviso}</span>` : ""}</div><div class="dino-variants">` +
       variante("♀", 225, p225, id + "_f") + variante("♂", 225, p225, id + "_m") +
       variante("⚪✂️", 600, p600, id + "_600") + variante("⚪✂️", 1200, p1200, id + "_1200") + "</div>";
     ordenado(sec.querySelector(".dinos-grid"), card, ".dino-card", "name");
   });
 
-  // Letras en orden (antes la I salia delante de la G)
+  { const p = document.createElement("p"); p.textContent = "Los dinos de un DLC (Dragontopia, Fantastic Tames, Tides of Fortune…) se pueden comprar y sacar sin tenerlo, pero el juego no te deja usarlos. Compra solo los de los DLC que tengas."; p.style.cssText = "margin:14px 0 0;padding:10px 14px;border-left:4px solid #ffb74d;background:rgba(255,183,77,.1);font-size:.9rem;line-height:1.5"; document.querySelector(".guide-legend").after(p); } // Aviso de DLC bajo la leyenda. Despues, letras en orden (antes la I salia delante de la G)
   const secciones = [...caja.querySelectorAll(".letter-section")];
   const fin = secciones[secciones.length - 1].nextSibling;
   secciones.sort((a, b) => a.dataset.letter.localeCompare(b.dataset.letter))
