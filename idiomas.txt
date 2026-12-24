@@ -1,4 +1,5 @@
 # Traducciones de la web de ARK. Una linea por texto: es|en|pt|fr|de|it. Los numeros se copian solos.
+5 pts / 15 min · Verificado: 10 pts|5 pts / 15 min · Verified: 10 pts|5 pts / 15 min · Verificado: 10 pts|5 pts / 15 min · Vérifié : 10 pts|5 pts / 15 Min. · Verifiziert: 10 pts|5 pts / 15 min · Verificato: 10 pts
 # --- portada general
 Comunidad DinoHeroes|DinoHeroes community|Comunidade DinoHeroes|Communauté DinoHeroes|DinoHeroes-Community|Community DinoHeroes
 Un mismo nombre.|One name.|Um só nome.|Un seul nom.|Ein Name.|Un solo nome.
