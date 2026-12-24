@@ -1,0 +1,262 @@
+# Traducciones de la web de ARK. Una linea por texto: es|en|pt|fr|de|it. Los numeros se copian solos.
+# --- portada general
+Comunidad DinoHeroes|DinoHeroes community|Comunidade DinoHeroes|Communauté DinoHeroes|DinoHeroes-Community|Community DinoHeroes
+Un mismo nombre.|One name.|Um só nome.|Un seul nom.|Ein Name.|Un solo nome.
+Tres mundos.|Three worlds.|Três mundos.|Trois mondes.|Drei Welten.|Tre mondi.
+Servidores de supervivencia en español. Elige tu juego y entra en la comunidad.|Survival servers run by a Spanish community. Pick your game and join us.|Servidores de sobrevivência de uma comunidade espanhola. Escolha seu jogo e entre.|Serveurs de survie d’une communauté espagnole. Choisissez votre jeu et rejoignez-nous.|Survival-Server einer spanischen Community. Wähl dein Spiel und mach mit.|Server di sopravvivenza di una community spagnola. Scegli il tuo gioco ed entra.
+Cluster PVE de 14 mapas conectados. Sistema de puntos propio, decay por rangos y eventos semanales.|PVE cluster of 14 connected maps. Our own points system, decay by rank and weekly events.|Cluster PVE de 14 mapas conectados. Sistema de pontos próprio, decay por nível e eventos semanais.|Cluster PVE de 14 cartes reliées. Système de points maison, decay selon le rang et événements chaque semaine.|PVE-Cluster mit 14 verbundenen Karten. Eigenes Punktesystem, Decay nach Rang und wöchentliche Events.|Cluster PVE di 14 mappe collegate. Sistema di punti proprio, decay in base al rango ed eventi settimanali.
+Servidor sin reglas con garaje de dinos, mercado entre jugadores, mapa en vivo, chat y voz por proximidad.|No-rules server with a dino garage, player market, live map, chat and proximity voice.|Servidor sem regras com garagem de dinos, mercado entre jogadores, mapa ao vivo, chat e voz por proximidade.|Serveur sans règles avec garage à dinos, marché entre joueurs, carte en direct, chat et voix de proximité.|Server ohne Regeln mit Dino-Garage, Spielermarkt, Live-Karte, Chat und Proximity-Voice.|Server senza regole con garage per dino, mercato tra giocatori, mappa in tempo reale, chat e voce di prossimità.
+Próxima expansión de la comunidad DinoHeroes. Detalles muy pronto.|The next DinoHeroes server. Details very soon.|Próxima expansão da comunidade DinoHeroes. Detalhes em breve.|Le prochain serveur DinoHeroes. Détails très bientôt.|Der nächste DinoHeroes-Server. Details folgen bald.|Il prossimo server DinoHeroes. Dettagli molto presto.
+Activo|Online|Ativo|En ligne|Online|Attivo
+Próximamente|Coming soon|Em breve|Bientôt|Demnächst|Prossimamente
+Modo|Mode|Modo|Mode|Modus|Modalità
+Growth|Growth|Crescimento|Croissance|Wachstum|Crescita
+Garaje|Garage|Garagem|Garage|Garage|Garage
+5 gratis|5 free|5 grátis|5 gratuits|5 gratis|5 gratis
+Estado|Status|Estado|État|Status|Stato
+En preparación|In the works|Em preparação|En préparation|In Arbeit|In preparazione
+# --- menu y pie
+Mapas|Maps|Mapas|Cartes|Karten|Mappe
+Features|Features|Recursos|Atouts|Features|Funzioni
+Rangos|Ranks|Níveis|Rangs|Ränge|Ranghi
+Tienda|Shop|Loja|Boutique|Shop|Negozio
+Kits|Kits|Kits|Kits|Kits|Kit
+KITS|KITS|KITS|KITS|KITS|KIT
+Votar|Vote|Votar|Voter|Abstimmen|Vota
+Votar →|Vote →|Votar →|Voter →|Abstimmen →|Vota →
+Donar|Donate|Doar|Faire un don|Spenden|Dona
+Donaciones|Donations|Doações|Dons|Spenden|Donazioni
+DONACIONES|DONATIONS|DOAÇÕES|DONS|SPENDEN|DONAZIONI
+VOTAR|VOTE|VOTAR|VOTER|ABSTIMMEN|VOTA
+Inicio|Home|Início|Accueil|Start|Home
+← Volver al inicio|← Back to home|← Voltar ao início|← Retour à l’accueil|← Zur Startseite|← Torna alla home
+© 2026 DinoHeroes · ARK Survival Ascended · Hecho con 🦕|© 2026 DinoHeroes · ARK Survival Ascended · Made with 🦕|© 2026 DinoHeroes · ARK Survival Ascended · Feito com 🦕|© 2026 DinoHeroes · ARK Survival Ascended · Fait avec 🦕|© 2026 DinoHeroes · ARK Survival Ascended · Gemacht mit 🦕|© 2026 DinoHeroes · ARK Survival Ascended · Fatto con 🦕
+© 2026 DinoHeroes · Las donaciones son voluntarias y no reembolsables · Hecho con 🦕|© 2026 DinoHeroes · Donations are voluntary and non-refundable · Made with 🦕|© 2026 DinoHeroes · As doações são voluntárias e não reembolsáveis · Feito com 🦕|© 2026 DinoHeroes · Les dons sont volontaires et non remboursables · Fait avec 🦕|© 2026 DinoHeroes · Spenden sind freiwillig und werden nicht erstattet · Gemacht mit 🦕|© 2026 DinoHeroes · Le donazioni sono volontarie e non rimborsabili · Fatto con 🦕
+# --- portada de ARK
+ARK: Survival Ascended · PVE · Español|ARK: Survival Ascended · PVE · Spain|ARK: Survival Ascended · PVE · Espanha|ARK: Survival Ascended · PVE · Espagne|ARK: Survival Ascended · PVE · Spanien|ARK: Survival Ascended · PVE · Spagna
+El cluster PVE definitivo en español. 14 mapas, comunidad activa, sistema de puntos y eventos semanales.|The ultimate Spanish PVE cluster. 14 maps, an active community, a points system and weekly events.|O melhor cluster PVE espanhol. 14 mapas, comunidade ativa, sistema de pontos e eventos semanais.|Le cluster PVE espagnol de référence. 14 cartes, une communauté active, un système de points et des événements chaque semaine.|Der spanische PVE-Cluster schlechthin. 14 Karten, aktive Community, Punktesystem und wöchentliche Events.|Il cluster PVE spagnolo per eccellenza. 14 mappe, community attiva, sistema di punti ed eventi settimanali.
+Unirse al Discord|Join the Discord|Entrar no Discord|Rejoindre le Discord|Zum Discord|Entra nel Discord
+Ver los mapas|See the maps|Ver os mapas|Voir les cartes|Karten ansehen|Vedi le mappe
+Registro de expedición|Expedition log|Registro de expedição|Journal d’expédition|Expeditionslogbuch|Registro di spedizione
+mapas, un cluster|maps, one cluster|mapas, um cluster|cartes, un cluster|Karten, ein Cluster|mappe, un cluster
+14 mapas, un cluster|14 maps, one cluster|14 mapas, um cluster|14 cartes, un cluster|14 Karten, ein Cluster|14 mappe, un cluster
+Estado actualizado desde el panel de administración del server.|Status updated from the server admin panel.|Estado atualizado pelo painel de administração do servidor.|État mis à jour depuis le panneau d’administration du serveur.|Status aus dem Admin-Panel des Servers.|Stato aggiornato dal pannello di amministrazione del server.
+En línea|Online|Online|En ligne|Online|Online
+Caído|Down|Fora do ar|Hors ligne|Offline|Non attivo
+Sistema|System|Sistema|Système|System|Sistema
+Lo que nos hace diferentes|What makes us different|O que nos torna diferentes|Ce qui nous rend différents|Was uns besonders macht|Che cosa ci rende diversi
+Tienda de Puntos|Points shop|Loja de pontos|Boutique à points|Punkteshop|Negozio a punti
+Gana puntos por tiempo jugado y canjéalos por dinos, recursos, kits y más. Comando: /shop|Earn points for time played and trade them for dinos, resources, kits and more. Command: /shop|Ganhe pontos por tempo jogado e troque por dinos, recursos, kits e mais. Comando: /shop|Gagnez des points en jouant et échangez-les contre des dinos, des ressources, des kits et plus. Commande : /shop|Sammle Punkte durch Spielzeit und tausche sie gegen Dinos, Ressourcen, Kits und mehr. Befehl: /shop|Guadagna punti con il tempo di gioco e scambiali con dino, risorse, kit e altro. Comando: /shop
+Daily Rewards|Daily rewards|Recompensas diárias|Récompenses quotidiennes|Tägliche Belohnungen|Ricompense giornaliere
+Reclama puntos gratis cada día con /daily. VIP obtiene 100 pts, Premium 150 pts. Reseteo cada 24h.|Claim free points every day with /daily. VIP gets 100 pts, Premium 150 pts. Resets every 24h.|Resgate pontos grátis todo dia com /daily. VIP recebe 100 pts, Premium 150 pts. Reinicia a cada 24h.|Récupérez des points gratuits chaque jour avec /daily. VIP : 100 pts, Premium : 150 pts. Remise à zéro toutes les 24 h.|Hol dir mit /daily jeden Tag Gratispunkte. VIP bekommt 100 pts, Premium 150 pts. Alle 24 Std. neu.|Ritira punti gratis ogni giorno con /daily. Il VIP riceve 100 pts, il Premium 150 pts. Si azzera ogni 24h.
+Sorteo Mensual|Monthly giveaway|Sorteio mensal|Tirage mensuel|Monatliche Verlosung|Estrazione mensile
+El primer día de cada mes sorteamos 15.000 puntos entre los miembros VIP y Premium.|On the first day of every month we give away 15.000 points among VIP and Premium members.|No primeiro dia de cada mês sorteamos 15.000 pontos entre os membros VIP e Premium.|Le premier jour de chaque mois, nous tirons au sort 15.000 points parmi les membres VIP et Premium.|Am ersten Tag jedes Monats verlosen wir 15.000 Punkte unter VIP- und Premium-Mitgliedern.|Il primo giorno di ogni mese estraiamo 15.000 punti tra i membri VIP e Premium.
+CrossChat Global|Global CrossChat|CrossChat global|CrossChat global|Globaler CrossChat|CrossChat globale
+Habla con jugadores de todos los mapas en tiempo real, desarrollado por nosotros, sin mods extra.|Talk to players on every map in real time. Built by us, no extra mods.|Fale com jogadores de todos os mapas em tempo real, feito por nós, sem mods extras.|Parlez en temps réel aux joueurs de toutes les cartes. Développé par nous, sans mod supplémentaire.|Sprich in Echtzeit mit Spielern auf allen Karten. Von uns entwickelt, ohne zusätzliche Mods.|Parla in tempo reale con i giocatori di tutte le mappe. Sviluppato da noi, senza mod extra.
+Sistema de Decay|Decay system|Sistema de decay|Système de decay|Decay-System|Sistema di decay
+Nuestro sistema propio protege tus estructuras según tu rango. Hasta 30 días para Premium.|Our own system protects your structures according to your rank. Up to 30 days for Premium.|Nosso próprio sistema protege suas estruturas conforme seu nível. Até 30 dias para Premium.|Notre propre système protège vos structures selon votre rang. Jusqu’à 30 jours pour Premium.|Unser eigenes System schützt deine Gebäude je nach Rang. Bis zu 30 Tage für Premium.|Il nostro sistema protegge le tue strutture in base al rango. Fino a 30 giorni per il Premium.
+Eventos Especiales|Special events|Eventos especiais|Événements spéciaux|Besondere Events|Eventi speciali
+Winter Wonderland activo hasta el 11 de enero. Además, eventos periódicos con recompensas, sorteos y actividades para la comunidad.|Winter Wonderland is on until 11 January. Plus regular events with rewards, giveaways and community activities.|Winter Wonderland ativo até 11 de janeiro. Além disso, eventos frequentes com recompensas, sorteios e atividades para a comunidade.|Winter Wonderland est actif jusqu’au 11 janvier. Et aussi des événements réguliers avec récompenses, tirages et activités pour la communauté.|Winter Wonderland läuft bis zum 11. Januar. Dazu regelmäßige Events mit Belohnungen, Verlosungen und Community-Aktionen.|Winter Wonderland attivo fino all’11 gennaio. Inoltre, eventi periodici con ricompense, estrazioni e attività per la community.
+Verificación Discord|Discord verification|Verificação no Discord|Vérification Discord|Discord-Verifizierung|Verifica Discord
+Vincula tu cuenta de ARK con Discord para gestionar tu decay, puntos y rango con /decay-verify.|Link your ARK account to Discord to manage your decay, points and rank with /decay-verify.|Vincule sua conta do ARK ao Discord para gerenciar seu decay, pontos e nível com /decay-verify.|Liez votre compte ARK à Discord pour gérer votre decay, vos points et votre rang avec /decay-verify.|Verknüpfe dein ARK-Konto mit Discord, um Decay, Punkte und Rang mit /decay-verify zu verwalten.|Collega il tuo account ARK a Discord per gestire decay, punti e rango con /decay-verify.
+Sistema de Votaciones|Voting system|Sistema de votação|Système de vote|Abstimmungen|Sistema di voto
+Vota cada 24 horas y gana 150 puntos por voto. Se reclaman a final de mes, con un mínimo de 20 votos.|Vote every 24 hours and earn 150 points per vote. Claimed at the end of the month, with at least 20 votes.|Vote a cada 24 horas e ganhe 150 pontos por voto. Resgate no fim do mês, com no mínimo 20 votos.|Votez toutes les 24 heures et gagnez 150 points par vote. À réclamer en fin de mois, avec au moins 20 votes.|Stimme alle 24 Stunden ab und verdiene 150 Punkte pro Stimme. Abholbar am Monatsende, ab mindestens 20 Stimmen.|Vota ogni 24 ore e guadagna 150 punti per voto. Si richiedono a fine mese, con un minimo di 20 voti.
+Dinos en Tienda|Dinos in the shop|Dinos na loja|Dinos en boutique|Dinos im Shop|Dino nel negozio
+Consigue dinos con puntos de la tienda: de cría a nivel 225, o castrados hasta nivel 1200.|Get dinos with shop points: for breeding at level 225, or neutered up to level 1200.|Consiga dinos com pontos da loja: para criação no nível 225, ou castrados até o nível 1200.|Obtenez des dinos avec les points de la boutique : reproducteurs au niveau 225, ou castrés jusqu’au niveau 1200.|Hol dir Dinos mit Shop-Punkten: zur Zucht auf Level 225 oder kastriert bis Level 1200.|Ottieni dino con i punti del negozio: da allevamento al livello 225, o castrati fino al livello 1200.
+Comunidad|Community|Comunidade|Communauté|Community|Community
+Rangos y privilegios|Ranks and perks|Níveis e vantagens|Rangs et avantages|Ränge und Vorteile|Ranghi e vantaggi
+Sin verificar|Not verified|Sem verificação|Non vérifié|Nicht verifiziert|Non verificato
+Acceso a todos los mapas|Access to all maps|Acesso a todos os mapas|Accès à toutes les cartes|Zugang zu allen Karten|Accesso a tutte le mappe
+Tienda de puntos básica|Basic points shop|Loja de pontos básica|Boutique à points de base|Einfacher Punkteshop|Negozio a punti base
+Decay: 5 días|Decay: 5 days|Decay: 5 dias|Decay : 5 jours|Decay: 5 Tage|Decay: 5 giorni
+Crosschat global|Global crosschat|Crosschat global|Crosschat global|Globaler Crosschat|Crosschat globale
+20 pts / 15 min · Daily 100 pts|20 pts / 15 min · Daily 100 pts|20 pts / 15 min · Diário 100 pts|20 pts / 15 min · Par jour 100 pts|20 pts / 15 Min. · Täglich 100 pts|20 pts / 15 min · Giornaliero 100 pts
+Todo lo de Default|Everything in Default|Tudo do Default|Tout ce qu’offre Default|Alles aus Default|Tutto ciò che offre Default
+Todo lo de VIP|Everything in VIP|Tudo do VIP|Tout ce qu’offre VIP|Alles aus VIP|Tutto ciò che offre VIP
+Daily reward: 100 puntos|Daily reward: 100 points|Recompensa diária: 100 pontos|Récompense quotidienne : 100 points|Tägliche Belohnung: 100 Punkte|Ricompensa giornaliera: 100 punti
+Puntos extra por tiempo jugado|Extra points for time played|Pontos extras por tempo jogado|Points supplémentaires en jouant|Extrapunkte für Spielzeit|Punti extra per il tempo di gioco
+Kit VIP exclusivo|Exclusive VIP kit|Kit VIP exclusivo|Kit VIP exclusif|Exklusives VIP-Kit|Kit VIP esclusivo
+Kit Premium exclusivo|Exclusive Premium kit|Kit Premium exclusivo|Kit Premium exclusif|Exklusives Premium-Kit|Kit Premium esclusivo
+Rol Discord VIP|VIP role on Discord|Cargo VIP no Discord|Rôle VIP sur Discord|VIP-Rolle auf Discord|Ruolo VIP su Discord
+Rol Discord Premium|Premium role on Discord|Cargo Premium no Discord|Rôle Premium sur Discord|Premium-Rolle auf Discord|Ruolo Premium su Discord
+Máxima generación de puntos|Highest points rate|Máxima geração de pontos|Gain de points maximal|Höchste Punkterate|Massimo guadagno di punti
+Acceso prioritario a eventos|Priority access to events|Acesso prioritário a eventos|Accès prioritaire aux événements|Bevorzugter Zugang zu Events|Accesso prioritario agli eventi
+Rango|Rank|Nível|Rang|Rang|Rango
+Protección|Protection|Proteção|Protection|Schutz|Protezione
+Notas|Notes|Notas|Notes|Hinweise|Note
+Default (sin verificar)|Default (not verified)|Default (sem verificação)|Default (non vérifié)|Default (nicht verifiziert)|Default (non verificato)
+5 días|5 days|5 dias|5 jours|5 Tage|5 giorni
+Verifica en Discord para mejorar|Verify on Discord to improve it|Verifique-se no Discord para melhorar|Vérifiez-vous sur Discord pour l’améliorer|Verifiziere dich auf Discord für mehr|Verificati su Discord per migliorare
+Vincula tu cuenta con /decay-verify|Link your account with /decay-verify|Vincule sua conta com /decay-verify|Liez votre compte avec /decay-verify|Verknüpfe dein Konto mit /decay-verify|Collega il tuo account con /decay-verify
+Rango VIP activo|Active VIP rank|Nível VIP ativo|Rang VIP actif|Aktiver VIP-Rang|Rango VIP attivo
+Rango Premium activo|Active Premium rank|Nível Premium ativo|Rang Premium actif|Aktiver Premium-Rang|Rango Premium attivo
+El decay nativo del juego está desactivado. DinoHeroes gestiona su propio sistema de decay diferenciado por rango.|The game’s own decay is turned off. DinoHeroes runs its own decay system, which depends on your rank.|O decay nativo do jogo está desativado. O DinoHeroes tem seu próprio sistema de decay, diferente para cada nível.|Le decay du jeu est désactivé. DinoHeroes gère son propre système de decay, différent selon le rang.|Der Decay des Spiels ist abgeschaltet. DinoHeroes nutzt ein eigenes Decay-System, das vom Rang abhängt.|Il decay nativo del gioco è disattivato. DinoHeroes gestisce il proprio sistema di decay, diverso per ogni rango.
+Reglas|Rules|Regras|Règles|Regeln|Regole
+Normas del servidor|Server rules|Regras do servidor|Règles du serveur|Serverregeln|Regole del server
+Respeto absoluto entre jugadores. Está prohibido el acoso, el insulto o el comportamiento tóxico dentro y fuera del juego.|Full respect between players. Harassment, insults and toxic behaviour are forbidden, in and out of the game.|Respeito absoluto entre jogadores. É proibido assédio, insultos ou comportamento tóxico dentro e fora do jogo.|Respect absolu entre joueurs. Le harcèlement, les insultes et les comportements toxiques sont interdits, dans le jeu comme en dehors.|Voller Respekt unter Spielern. Belästigung, Beleidigungen und toxisches Verhalten sind im Spiel und außerhalb verboten.|Rispetto assoluto tra giocatori. Sono vietati molestie, insulti e comportamenti tossici dentro e fuori dal gioco.
+No al griefing. Está prohibido bloquear recursos, rutas de paso, obeliscos o las bases de otros jugadores.|No griefing. Blocking resources, paths, obelisks or other players’ bases is forbidden.|Sem griefing. É proibido bloquear recursos, passagens, obeliscos ou as bases de outros jogadores.|Pas de griefing. Il est interdit de bloquer les ressources, les passages, les obélisques ou les bases des autres joueurs.|Kein Griefing. Ressourcen, Wege, Obelisken oder Basen anderer Spieler zu blockieren ist verboten.|No al griefing. È vietato bloccare risorse, passaggi, obelischi o le basi di altri giocatori.
+Bases razonables. No construyas estructuras excesivas que afecten el rendimiento del servidor o bloqueen spawns.|Reasonable bases. Do not build oversized structures that hurt server performance or block spawns.|Bases razoáveis. Não construa estruturas excessivas que afetem o desempenho do servidor ou bloqueiem spawns.|Des bases raisonnables. Ne construisez pas de structures démesurées qui nuisent aux performances du serveur ou bloquent les spawns.|Vernünftige Basen. Baue keine übergroßen Gebäude, die die Serverleistung stören oder Spawns blockieren.|Basi ragionevoli. Non costruire strutture eccessive che danneggino le prestazioni del server o blocchino gli spawn.
+No al exploit o cheating. Cualquier bug o exploit debe reportarse. Su uso es motivo de ban inmediato.|No exploits or cheating. Any bug or exploit must be reported. Using one means an immediate ban.|Sem exploits ou cheats. Todo bug ou exploit deve ser reportado. Usá-los leva a ban imediato.|Pas d’exploits ni de triche. Tout bug ou exploit doit être signalé. Leur utilisation entraîne un ban immédiat.|Keine Exploits und kein Cheating. Jeder Bug oder Exploit muss gemeldet werden. Wer sie nutzt, wird sofort gebannt.|No a exploit e cheat. Ogni bug o exploit va segnalato. Usarli comporta il ban immediato.
+Idioma español en el chat global. Puedes usar tu idioma en privado o con tu tribu.|Spanish in the global chat. You can use your own language in private or with your tribe.|Espanhol no chat global. Você pode usar seu idioma em privado ou com sua tribo.|Espagnol dans le chat global. Vous pouvez utiliser votre langue en privé ou avec votre tribu.|Im globalen Chat wird Spanisch gesprochen. Privat oder mit deinem Stamm kannst du deine Sprache nutzen.|Spagnolo nella chat globale. Puoi usare la tua lingua in privato o con la tua tribù.
+Verifica tu cuenta en Discord para pasar de 5 a 15 días de protección y acceder a todos los beneficios del sistema de decay.|Verify your account on Discord to go from 5 to 15 days of protection and get every benefit of the decay system.|Verifique sua conta no Discord para passar de 5 a 15 dias de proteção e ter todos os benefícios do sistema de decay.|Vérifiez votre compte sur Discord pour passer de 5 à 15 jours de protection et profiter de tous les avantages du système de decay.|Verifiziere dein Konto auf Discord, um von 5 auf 15 Tage Schutz zu kommen und alle Vorteile des Decay-Systems zu nutzen.|Verifica il tuo account su Discord per passare da 5 a 15 giorni di protezione e avere tutti i vantaggi del sistema di decay.
+# --- kits
+Tienda de puntos|Points shop|Loja de pontos|Boutique à points|Punkteshop|Negozio a punti
+Kits de Tienda|Shop kits|Kits da loja|Kits de la boutique|Shop-Kits|Kit del negozio
+Kits disponibles en la tienda del servidor. Sin límite de usos. Canjéalos con tus puntos usando|Kits available in the server shop. No usage limit. Get them with your points using|Kits disponíveis na loja do servidor. Sem limite de usos. Troque seus pontos por eles usando|Kits disponibles dans la boutique du serveur. Sans limite d’utilisation. Échangez vos points avec|Kits aus dem Servershop. Ohne Nutzungslimit. Hol sie dir für deine Punkte mit|Kit disponibili nel negozio del server. Senza limiti di utilizzo. Scambiali con i tuoi punti usando
+en el juego.|in the game.|no jogo.|en jeu.|im Spiel.|nel gioco.
+Los kits|The kits|Os kits|Les kits|Die Kits|I kit
+y|and|e|et|und|e
+están disponibles para jugadores con membresía|are available to players with a membership:|estão disponíveis para jogadores com assinatura|sont réservés aux joueurs avec un abonnement|gibt es für Spieler mit einer Mitgliedschaft:|sono disponibili per i giocatori con abbonamento
+VIP o Premium|VIP or Premium|VIP ou Premium|VIP ou Premium|VIP oder Premium|VIP o Premium
+. El kit|. The|. O kit|. Le kit|. Das Kit|. Il kit
+es exclusivo para|kit is only for|é exclusivo para|est réservé à|gibt es nur für|è esclusivo per
+. Puedes obtener puntos jugando, con el|. You can earn points by playing, with|. Você ganha pontos jogando, com o|. Vous gagnez des points en jouant, avec le|. Punkte bekommst du durch Spielen, mit|. Puoi ottenere punti giocando, con il
+, votando o mediante donación. Sin límite de usos — puedes canjear el mismo kit tantas veces como quieras.|, by voting or by donating. No usage limit: you can get the same kit as many times as you want.|, votando ou doando. Sem limite de usos: você pode resgatar o mesmo kit quantas vezes quiser.|, en votant ou en faisant un don. Sans limite : vous pouvez prendre le même kit autant de fois que vous voulez.|, durch Abstimmen oder Spenden. Kein Limit: Du kannst dasselbe Kit so oft holen, wie du willst.|, votando o donando. Senza limiti: puoi riscattare lo stesso kit tutte le volte che vuoi.
+3.000 puntos|3.000 points|3.000 pontos|3.000 points|3.000 Punkte|3.000 punti
+Disponible para VIP y Premium|Available for VIP and Premium|Disponível para VIP e Premium|Disponible pour VIP et Premium|Für VIP und Premium|Disponibile per VIP e Premium
+Exclusivo Premium|Premium only|Exclusivo Premium|Exclusif Premium|Nur für Premium|Esclusivo Premium
+Equipamiento|Equipment|Equipamento|Équipement|Ausrüstung|Equipaggiamento
+Armadura Metal|Metal armor|Armadura de metal|Armure en métal|Metallrüstung|Armatura di metallo
+Hacha y Pico|Hatchet and pick|Machado e picareta|Hache et pioche|Axt und Spitzhacke|Ascia e piccone
+Rifle Longneck|Longneck rifle|Rifle Longneck|Fusil Longneck|Longneck-Gewehr|Fucile Longneck
+Base Metal|Metal base|Base de metal|Base en métal|Metallbasis|Base di metallo
+12 Cimientos|12 foundations|12 fundações|12 fondations|12 Fundamente|12 fondamenta
+20 Paredes|20 walls|20 paredes|20 murs|20 Wände|20 pareti
+1 Puerta|1 door|1 porta|1 porte|1 Tür|1 porta
+12 Techos|12 ceilings|12 tetos|12 plafonds|12 Decken|12 soffitti
+Recursos|Resources|Recursos|Ressources|Ressourcen|Risorse
+500 Elemento|500 Element|500 Elemento|500 Éléments|500 Element|500 Elemento
+10 Kibbles Excepcionales|10 exceptional kibbles|10 kibbles excepcionais|10 kibbles exceptionnels|10 außergewöhnliche Kibbles|10 kibble eccezionali
+20 Kibbles Extraordinarios|20 extraordinary kibbles|20 kibbles extraordinários|20 kibbles extraordinaires|20 außerordentliche Kibbles|20 kibble straordinari
+300 Gasolina|300 gasoline|300 gasolina|300 essence|300 Benzin|300 benzina
+Generador CS|CS generator|Gerador CS|Générateur CS|CS-Generator|Generatore CS
+Dino incluido|Dino included|Dino incluído|Dino inclus|Dino inklusive|Dino incluso
+Dinos incluidos|Dinos included|Dinos incluídos|Dinos inclus|Dinos inklusive|Dino inclusi
+Grifo Lvl 225|Griffin Lvl 225|Grifo Lvl 225|Griffon Lvl 225|Greif Lvl 225|Grifone Lvl 225
+Sin límite de usos|No usage limit|Sem limite de usos|Sans limite d’utilisation|Kein Nutzungslimit|Senza limiti di utilizzo
+Set Antidisturbios|Riot set|Conjunto antimotim|Tenue anti-émeute|Riot-Set|Set antisommossa
+Escopeta|Shotgun|Escopeta|Fusil à pompe|Schrotflinte|Fucile a pompa
+Motosierra|Chainsaw|Motosserra|Tronçonneuse|Kettensäge|Motosega
+300 Balas de Escopeta|300 shotgun shells|300 cartuchos de escopeta|300 cartouches de fusil à pompe|300 Schrotpatronen|300 cartucce per fucile a pompa
+Set Tek|Tek set|Conjunto Tek|Tenue Tek|Tek-Set|Set Tek
+¿QUIERES MÁS PUNTOS? DONA Y APOYA EL SERVIDOR|WANT MORE POINTS? DONATE AND SUPPORT THE SERVER|QUER MAIS PONTOS? DOE E APOIE O SERVIDOR|ENVIE DE PLUS DE POINTS ? FAITES UN DON ET SOUTENEZ LE SERVEUR|MEHR PUNKTE? SPENDE UND UNTERSTÜTZE DEN SERVER|VUOI PIÙ PUNTI? DONA E SOSTIENI IL SERVER
+Donar con PayPal|Donate with PayPal|Doar com PayPal|Faire un don avec PayPal|Mit PayPal spenden|Dona con PayPal
+Las donaciones son voluntarias y no reembolsables ·|Donations are voluntary and non-refundable ·|As doações são voluntárias e não reembolsáveis ·|Les dons sont volontaires et non remboursables ·|Spenden sind freiwillig und werden nicht erstattet ·|Le donazioni sono volontarie e non rimborsabili ·
+Ver packs y membresías|See packs and memberships|Ver pacotes e assinaturas|Voir les packs et abonnements|Pakete und Mitgliedschaften ansehen|Vedi pacchetti e abbonamenti
+# --- donaciones
+Apoya el servidor|Support the server|Apoie o servidor|Soutenez le serveur|Unterstütze den Server|Sostieni il server
+Apoya DinoHeroes|Support DinoHeroes|Apoie o DinoHeroes|Soutenez DinoHeroes|Unterstütze DinoHeroes|Sostieni DinoHeroes
+Tu apoyo mantiene DinoHeroes funcionando. A cambio de tu donación recibes puntos y contenido exclusivo para mejorar tu experiencia en el servidor.|Your support keeps DinoHeroes running. In return for your donation you get points and exclusive content for the server.|Seu apoio mantém o DinoHeroes funcionando. Em troca da doação você recebe pontos e conteúdo exclusivo no servidor.|Votre soutien fait vivre DinoHeroes. En échange de votre don, vous recevez des points et du contenu exclusif sur le serveur.|Deine Unterstützung hält DinoHeroes am Laufen. Für deine Spende bekommst du Punkte und exklusive Inhalte auf dem Server.|Il tuo sostegno tiene in vita DinoHeroes. In cambio della donazione ricevi punti e contenuti esclusivi nel server.
+Conversión oficial: 1€ = 1.000 puntos|Official rate: €1 = 1.000 points|Conversão oficial: 1€ = 1.000 pontos|Taux officiel : 1 € = 1.000 points|Offizieller Kurs: 1 € = 1.000 Punkte|Conversione ufficiale: 1€ = 1.000 punti
+Suscripciones mensuales|Monthly memberships|Assinaturas mensais|Abonnements mensuels|Monatliche Mitgliedschaften|Abbonamenti mensili
+Membresías|Memberships|Assinaturas|Abonnements|Mitgliedschaften|Abbonamenti
+Ventajas mensuales renovables. Obtén tu membresía abriendo un ticket en Discord.|Perks that you can renew every month. Get your membership by opening a ticket on Discord.|Vantagens mensais renováveis. Consiga sua assinatura abrindo um ticket no Discord.|Avantages renouvelables chaque mois. Obtenez votre abonnement en ouvrant un ticket sur Discord.|Vorteile, die du jeden Monat verlängern kannst. Für die Mitgliedschaft öffne ein Ticket auf Discord.|Vantaggi mensili rinnovabili. Ottieni il tuo abbonamento aprendo un ticket su Discord.
+/ mes · 30 días · Rol Discord VIP|/ month · 30 days · VIP role on Discord|/ mês · 30 dias · Cargo VIP no Discord|/ mois · 30 jours · Rôle VIP sur Discord|/ Monat · 30 Tage · VIP-Rolle auf Discord|/ mese · 30 giorni · Ruolo VIP su Discord
+/ mes · 30 días · Rol Discord Premium|/ month · 30 days · Premium role on Discord|/ mês · 30 dias · Cargo Premium no Discord|/ mois · 30 jours · Rôle Premium sur Discord|/ Monat · 30 Tage · Premium-Rolle auf Discord|/ mese · 30 giorni · Ruolo Premium su Discord
+20 puntos cada 15 minutos jugando|20 points for every 15 minutes played|20 pontos a cada 15 minutos jogando|20 points toutes les 15 minutes de jeu|20 Punkte pro 15 Minuten Spielzeit|20 punti ogni 15 minuti di gioco
+100 puntos extra diarios con /daily|100 extra points a day with /daily|100 pontos extras por dia com /daily|100 points de plus par jour avec /daily|100 Extrapunkte am Tag mit /daily|100 punti extra al giorno con /daily
++10% de puntos extra en donaciones|+10% extra points on donations|+10% de pontos extras em doações|+10% de points en plus sur les dons|+10% Extrapunkte bei Spenden|+10% di punti extra sulle donazioni
+Protección de estructuras 30 días sin conexión|30 days of structure protection while offline|Proteção de estruturas por 30 dias sem conectar|Structures protégées 30 jours sans connexion|30 Tage Gebäudeschutz ohne Login|Strutture protette per 30 giorni senza connettersi
+Kit mensual gratuito|Free monthly kit|Kit mensal gratuito|Kit mensuel gratuit|Gratis-Kit jeden Monat|Kit mensile gratuito
+Acceso al kit_gamma (3.000 pts)|Access to kit_gamma (3.000 pts)|Acesso ao kit_gamma (3.000 pts)|Accès au kit_gamma (3.000 pts)|Zugang zu kit_gamma (3.000 pts)|Accesso al kit_gamma (3.000 pts)
+Acceso al kit_beta (5.000 pts)|Access to kit_beta (5.000 pts)|Acesso ao kit_beta (5.000 pts)|Accès au kit_beta (5.000 pts)|Zugang zu kit_beta (5.000 pts)|Accesso al kit_beta (5.000 pts)
+Acceso exclusivo al kit_alfa (7.000 pts)|Exclusive access to kit_alfa (7.000 pts)|Acesso exclusivo ao kit_alfa (7.000 pts)|Accès exclusif au kit_alfa (7.000 pts)|Exklusiver Zugang zu kit_alfa (7.000 pts)|Accesso esclusivo al kit_alfa (7.000 pts)
+Cada 3 meses continuados: 1 Dino aleatorio Lvl 600 con montura|Every 3 months in a row: 1 random Lvl 600 dino with saddle|A cada 3 meses seguidos: 1 dino aleatório Lvl 600 com sela|Tous les 3 mois consécutifs : 1 dino aléatoire Lvl 600 avec selle|Alle 3 Monate am Stück: 1 zufälliger Dino Lvl 600 mit Sattel|Ogni 3 mesi consecutivi: 1 dino casuale Lvl 600 con sella
+Obtén tu membresía abriendo un ticket en Discord|Get your membership by opening a ticket on Discord|Consiga sua assinatura abrindo um ticket no Discord|Obtenez votre abonnement en ouvrant un ticket sur Discord|Für die Mitgliedschaft öffne ein Ticket auf Discord|Ottieni il tuo abbonamento aprendo un ticket su Discord
+Obtener VIP vía Discord|Get VIP on Discord|Obter VIP pelo Discord|Obtenir VIP sur Discord|VIP über Discord holen|Ottieni VIP su Discord
+Obtener Premium vía Discord|Get Premium on Discord|Obter Premium pelo Discord|Obtenir Premium sur Discord|Premium über Discord holen|Ottieni Premium su Discord
+Obtener vía Discord|Get it on Discord|Obter pelo Discord|Obtenir sur Discord|Über Discord holen|Ottieni su Discord
+Packs únicos|One-time packs|Pacotes únicos|Packs uniques|Einmalige Pakete|Pacchetti una tantum
+Packs de|Packs to|Pacotes de|Packs de|Pakete zur|Pacchetti di
+Apoyo|Support us|Apoio|Soutien|Unterstützung|Sostegno
+Packs de una sola vez con contenido exclusivo. Todos incluyen puntos de regalo. Obtén tu pack abriendo un ticket en Discord.|One-time packs with exclusive content. All of them include bonus points. Get your pack by opening a ticket on Discord.|Pacotes de uma só vez com conteúdo exclusivo. Todos incluem pontos de presente. Consiga o seu abrindo um ticket no Discord.|Packs uniques avec du contenu exclusif. Tous incluent des points offerts. Obtenez le vôtre en ouvrant un ticket sur Discord.|Einmalige Pakete mit exklusiven Inhalten. Alle enthalten geschenkte Punkte. Öffne dafür ein Ticket auf Discord.|Pacchetti una tantum con contenuti esclusivi. Tutti includono punti in regalo. Ottieni il tuo aprendo un ticket su Discord.
+Superviviente|Survivor|Sobrevivente|Survivant|Überlebender|Sopravvissuto
+Cazador|Hunter|Caçador|Chasseur|Jäger|Cacciatore
+Alfa|Alpha|Alfa|Alpha|Alpha|Alfa
+Ascensión|Ascension|Ascensão|Ascension|Aufstieg|Ascensione
+25.000 puntos incluidos|25.000 points included|25.000 pontos incluídos|25.000 points inclus|25.000 Punkte inklusive|25.000 punti inclusi
+Contenido|Contents|Conteúdo|Contenu|Inhalt|Contenuto
+Set Armadura Tek Ascendente|Ascendant Tek armor set|Conjunto de armadura Tek ascendente|Set d’armure Tek ascendante|Aszendentes Tek-Rüstungsset|Set armatura Tek ascendente
+Set Armadura Metal Ascendente|Ascendant metal armor set|Conjunto de armadura de metal ascendente|Set d’armure en métal ascendante|Aszendentes Metallrüstungsset|Set armatura di metallo ascendente
+Set Armadura Camuflaje Ascendente|Ascendant ghillie armor set|Conjunto de armadura de camuflagem ascendente|Set d’armure de camouflage ascendante|Aszendentes Ghillie-Rüstungsset|Set armatura mimetica ascendente
+Set Armadura Pelaje Ascendente|Ascendant fur armor set|Conjunto de armadura de pele ascendente|Set d’armure en fourrure ascendante|Aszendentes Fellrüstungsset|Set armatura di pelliccia ascendente
+1 Plano Ascendente a elegir|1 ascendant blueprint of your choice|1 projeto ascendente à escolha|1 plan ascendant au choix|1 aszendenter Bauplan nach Wahl|1 progetto ascendente a scelta
+2 Planos Ascendentes a elegir|2 ascendant blueprints of your choice|2 projetos ascendentes à escolha|2 plans ascendants au choix|2 aszendente Baupläne nach Wahl|2 progetti ascendenti a scelta
+1 Item Ascendente a elegir|1 ascendant item of your choice|1 item ascendente à escolha|1 objet ascendant au choix|1 aszendenter Gegenstand nach Wahl|1 oggetto ascendente a scelta
+2 Items Ascendentes a elegir|2 ascendant items of your choice|2 itens ascendentes à escolha|2 objets ascendants au choix|2 aszendente Gegenstände nach Wahl|2 oggetti ascendenti a scelta
+1 Dino Lvl 225 a elegir|1 Lvl 225 dino of your choice|1 dino Lvl 225 à escolha|1 dino Lvl 225 au choix|1 Dino Lvl 225 nach Wahl|1 dino Lvl 225 a scelta
+1 Pareja de Dinos Lvl 225 a elegir|1 pair of Lvl 225 dinos of your choice|1 casal de dinos Lvl 225 à escolha|1 couple de dinos Lvl 225 au choix|1 Dino-Paar Lvl 225 nach Wahl|1 coppia di dino Lvl 225 a scelta
+2 Parejas de Dinos Lvl 225 a elegir|2 pairs of Lvl 225 dinos of your choice|2 casais de dinos Lvl 225 à escolha|2 couples de dinos Lvl 225 au choix|2 Dino-Paare Lvl 225 nach Wahl|2 coppie di dino Lvl 225 a scelta
+1 Impronta 200% (solo Dinos Lvl 1200)|1 imprint at 200% (Lvl 1200 dinos only)|1 imprint de 200% (só dinos Lvl 1200)|1 imprégnation à 200% (dinos Lvl 1200 seulement)|1 Prägung mit 200% (nur Dinos Lvl 1200)|1 imprinting al 200% (solo dino Lvl 1200)
+3 Improntas 200% (solo Dinos Lvl 1200)|3 imprints at 200% (Lvl 1200 dinos only)|3 imprints de 200% (só dinos Lvl 1200)|3 imprégnations à 200% (dinos Lvl 1200 seulement)|3 Prägungen mit 200% (nur Dinos Lvl 1200)|3 imprinting al 200% (solo dino Lvl 1200)
+DONA DIRECTAMENTE VÍA PAYPAL|DONATE DIRECTLY WITH PAYPAL|DOE DIRETAMENTE PELO PAYPAL|FAITES UN DON DIRECTEMENT AVEC PAYPAL|DIREKT MIT PAYPAL SPENDEN|DONA DIRETTAMENTE CON PAYPAL
+Las donaciones son voluntarias y no reembolsables.|Donations are voluntary and non-refundable.|As doações são voluntárias e não reembolsáveis.|Les dons sont volontaires et non remboursables.|Spenden sind freiwillig und werden nicht erstattet.|Le donazioni sono volontarie e non rimborsabili.
+Puedes indicar en el concepto el pack o membresía que deseas.|You can write the pack or membership you want in the payment note.|Você pode indicar na mensagem o pacote ou a assinatura que deseja.|Vous pouvez indiquer dans la note le pack ou l’abonnement souhaité.|Du kannst im Verwendungszweck das gewünschte Paket oder die Mitgliedschaft angeben.|Puoi indicare nella nota il pacchetto o l’abbonamento che desideri.
+Información legal y condiciones|Legal information and terms|Informações legais e condições|Informations légales et conditions|Rechtliches und Bedingungen|Informazioni legali e condizioni
+es un servidor privado de ARK: Survival Ascended mantenido por la comunidad. Las donaciones realizadas tienen como único fin sufragar los costes de mantenimiento, infraestructura y operación del servidor.|is a private ARK: Survival Ascended server maintained by its community. Donations serve only to cover the costs of maintaining, hosting and running the server.|é um servidor privado de ARK: Survival Ascended mantido pela comunidade. As doações têm como único fim cobrir os custos de manutenção, infraestrutura e operação do servidor.|est un serveur privé ARK: Survival Ascended maintenu par sa communauté. Les dons servent uniquement à couvrir les coûts de maintenance, d’infrastructure et de fonctionnement du serveur.|ist ein privater ARK: Survival Ascended-Server, der von der Community getragen wird. Spenden dienen ausschließlich dazu, die Kosten für Wartung, Infrastruktur und Betrieb des Servers zu decken.|è un server privato di ARK: Survival Ascended mantenuto dalla community. Le donazioni hanno come unico scopo coprire i costi di manutenzione, infrastruttura e gestione del server.
+Las donaciones no son reembolsables|Donations are not refundable|As doações não são reembolsáveis|Les dons ne sont pas remboursables|Spenden werden nicht erstattet|Le donazioni non sono rimborsabili
+bajo ninguna circunstancia una vez que el contenido asociado haya sido entregado. Al realizar una donación el usuario acepta expresamente esta condición.|under any circumstances once the associated content has been delivered. By making a donation, the user expressly accepts this condition.|em nenhuma circunstância depois que o conteúdo associado tiver sido entregue. Ao fazer uma doação, o usuário aceita expressamente esta condição.|en aucune circonstance une fois le contenu associé remis. En faisant un don, l’utilisateur accepte expressément cette condition.|unter keinen Umständen, sobald die zugehörigen Inhalte geliefert wurden. Mit einer Spende akzeptiert der Nutzer diese Bedingung ausdrücklich.|in nessuna circostanza una volta consegnato il contenuto associato. Effettuando una donazione, l’utente accetta espressamente questa condizione.
+Los packs y membresías no constituyen una compraventa de bienes o servicios digitales, sino una contribución voluntaria al mantenimiento del servidor a cambio de contenido virtual sin valor económico real. DinoHeroes se reserva el derecho de modificar, interrumpir o cesar el servicio en cualquier momento sin previo aviso y sin obligación de reembolso.|Packs and memberships are not a sale of digital goods or services, but a voluntary contribution to the upkeep of the server in exchange for virtual content with no real economic value. DinoHeroes reserves the right to change, interrupt or end the service at any time, without prior notice and without any obligation to refund.|Os pacotes e assinaturas não constituem compra e venda de bens ou serviços digitais, e sim uma contribuição voluntária para a manutenção do servidor em troca de conteúdo virtual sem valor econômico real. O DinoHeroes se reserva o direito de modificar, interromper ou encerrar o serviço a qualquer momento, sem aviso prévio e sem obrigação de reembolso.|Les packs et abonnements ne constituent pas une vente de biens ou de services numériques, mais une contribution volontaire à l’entretien du serveur en échange de contenu virtuel sans valeur économique réelle. DinoHeroes se réserve le droit de modifier, d’interrompre ou de cesser le service à tout moment, sans préavis et sans obligation de remboursement.|Pakete und Mitgliedschaften sind kein Verkauf digitaler Waren oder Dienstleistungen, sondern ein freiwilliger Beitrag zum Erhalt des Servers im Tausch gegen virtuelle Inhalte ohne realen wirtschaftlichen Wert. DinoHeroes behält sich vor, den Dienst jederzeit ohne Vorankündigung und ohne Erstattungspflicht zu ändern, zu unterbrechen oder einzustellen.|I pacchetti e gli abbonamenti non costituiscono una compravendita di beni o servizi digitali, ma un contributo volontario al mantenimento del server in cambio di contenuti virtuali senza valore economico reale. DinoHeroes si riserva il diritto di modificare, interrompere o cessare il servizio in qualsiasi momento, senza preavviso e senza obbligo di rimborso.
+DinoHeroes no está afiliado ni asociado con Studio Wildcard o ARK: Survival Ascended de forma oficial. Para cualquier consulta abre un ticket en nuestro|DinoHeroes is not officially affiliated or associated with Studio Wildcard or ARK: Survival Ascended. For any question, open a ticket on our|O DinoHeroes não é afiliado nem associado oficialmente ao Studio Wildcard ou ao ARK: Survival Ascended. Para qualquer dúvida, abra um ticket no nosso|DinoHeroes n’est ni affilié ni associé officiellement à Studio Wildcard ou à ARK: Survival Ascended. Pour toute question, ouvrez un ticket sur notre|DinoHeroes ist nicht offiziell mit Studio Wildcard oder ARK: Survival Ascended verbunden. Bei Fragen öffne ein Ticket auf unserem|DinoHeroes non è ufficialmente affiliato né associato a Studio Wildcard o ad ARK: Survival Ascended. Per qualsiasi domanda apri un ticket nel nostro
+servidor de Discord|Discord server|servidor do Discord|serveur Discord|Discord-Server|server Discord
+# --- votar
+Vota · Acumula · Gana|Vote · Collect · Win|Vote · Acumule · Ganhe|Votez · Cumulez · Gagnez|Abstimmen · Sammeln · Gewinnen|Vota · Accumula · Vinci
+Votaciones|Voting|Votação|Votes|Abstimmung|Votazioni
+Vota por DinoHeroes cada día con tu cuenta de Steam y acumula votos. A final de mes abre un ticket en Discord para reclamar tus|Vote for DinoHeroes every day with your Steam account and collect votes. At the end of the month, open a ticket on Discord to claim your|Vote no DinoHeroes todo dia com sua conta Steam e acumule votos. No fim do mês, abra um ticket no Discord para resgatar seus|Votez pour DinoHeroes chaque jour avec votre compte Steam et cumulez les votes. En fin de mois, ouvrez un ticket sur Discord pour réclamer vos|Stimme jeden Tag mit deinem Steam-Konto für DinoHeroes ab und sammle Stimmen. Öffne am Monatsende ein Ticket auf Discord und hol dir deine|Vota per DinoHeroes ogni giorno con il tuo account Steam e accumula voti. A fine mese apri un ticket su Discord per richiedere i tuoi
+150 puntos por voto|150 points per vote|150 pontos por voto|150 points par vote|150 Punkte pro Stimme|150 punti per voto
+El listado más popular de ARK ASA. Vota cada 24 horas con tu cuenta de Steam.|The most popular ARK ASA server list. Vote every 24 hours with your Steam account.|A lista mais popular do ARK ASA. Vote a cada 24 horas com sua conta Steam.|La liste la plus populaire d’ARK ASA. Votez toutes les 24 heures avec votre compte Steam.|Die beliebteste Serverliste für ARK ASA. Stimme alle 24 Stunden mit deinem Steam-Konto ab.|La lista più popolare di ARK ASA. Vota ogni 24 ore con il tuo account Steam.
+Cómo funciona|How it works|Como funciona|Comment ça marche|So funktioniert es|Come funziona
+Pulsa|Press|Clique em|Appuyez sur|Klicke auf|Premi
+y vota con tu cuenta de|and vote with your account on|e vote com sua conta|et votez avec votre compte|und stimme mit deinem Konto ab:|e vota con il tuo account
+Puedes votar|You can vote|Você pode votar|Vous pouvez voter|Du kannst abstimmen:|Puoi votare
+cada 24 horas|every 24 hours|a cada 24 horas|toutes les 24 heures|alle 24 Stunden|ogni 24 ore
+. Necesitas un mínimo de|. You need at least|. Você precisa de no mínimo|. Il vous faut au moins|. Du brauchst mindestens|. Ti servono almeno
+20 votos|20 votes|20 votos|20 votes|20 Stimmen|20 voti
+para recibir recompensa.|to get the reward.|para receber a recompensa.|pour recevoir la récompense.|für die Belohnung.|per ricevere la ricompensa.
+A|At the|No|En|Zum|A
+final de mes|end of the month|fim do mês|fin de mois|Monatsende|fine mese
+abre un ticket en Discord para reclamar tus|open a ticket on Discord to claim your|abra um ticket no Discord para resgatar seus|ouvrez un ticket sur Discord pour réclamer vos|öffne ein Ticket auf Discord und hol dir deine|apri un ticket su Discord per richiedere i tuoi
+Recompensa|Reward|Recompensa|Récompense|Belohnung|Ricompensa
+Por cada voto|For each vote|Por cada voto|Pour chaque vote|Für jede Stimme|Per ogni voto
+Acumulado mensualmente|Added up each month|Acumulado por mês|Cumulé chaque mois|Monatlich gesammelt|Accumulato ogni mese
+Mínimo requerido|Minimum needed|Mínimo exigido|Minimum requis|Mindestens nötig|Minimo richiesto
+Para recibir recompensa|To get the reward|Para receber a recompensa|Pour recevoir la récompense|Für die Belohnung|Per ricevere la ricompensa
+Reparto|Payout|Distribuição|Distribution|Auszahlung|Distribuzione
+Votos del mes anterior|Votes from last month|Votos do mês anterior|Votes du mois précédent|Stimmen des Vormonats|Voti del mese precedente
+Día 1|Day 1|Dia 1|Le 1er|Am 1.|Il giorno 1
+Los puntos se usan en la tienda con|Use your points in the shop with|Os pontos são usados na loja com|Les points s’utilisent dans la boutique avec|Punkte löst du im Shop ein mit|I punti si usano nel negozio con
+Estado del cluster|Cluster status|Estado do cluster|État du cluster|Cluster-Status|Stato del cluster
+# --- tienda de dinos
+Dino Shop|Dino Shop|Loja de dinos|Boutique de dinos|Dino-Shop|Negozio di dino
+DINO SHOP|DINO SHOP|LOJA DE DINOS|BOUTIQUE DE DINOS|DINO-SHOP|NEGOZIO DI DINO
+Tienda de Dinos|Dino Shop|Loja de dinos|Boutique de dinos|Dino-Shop|Negozio di dino
+Más de 300 dinos disponibles. Canjéalos con tus puntos usando|More than 300 dinos available. Get them with your points using|Mais de 300 dinos disponíveis. Troque seus pontos por eles usando|Plus de 300 dinos disponibles. Échangez vos points avec|Über 300 Dinos verfügbar. Hol sie dir für deine Punkte mit|Più di 300 dino disponibili. Scambiali con i tuoi punti usando
+en el juego. ⚪✂️ = mutado/castrado.|in the game. ⚪✂️ = mutated/neutered.|no jogo. ⚪✂️ = mutado/castrado.|en jeu. ⚪✂️ = muté/castré.|im Spiel. ⚪✂️ = mutiert/kastriert.|nel gioco. ⚪✂️ = mutato/castrato.
+Comandos básicos|Basic commands|Comandos básicos|Commandes de base|Wichtigste Befehle|Comandi di base
+Ver tus puntos|See your points|Ver seus pontos|Voir vos points|Deine Punkte ansehen|Vedi i tuoi punti
+Abrir la tienda|Open the shop|Abrir a loja|Ouvrir la boutique|Shop öffnen|Apri il negozio
+Comprar un dino|Buy a dino|Comprar um dino|Acheter un dino|Dino kaufen|Compra un dino
+Puntos diarios gratis|Free daily points|Pontos diários grátis|Points quotidiens gratuits|Tägliche Gratispunkte|Punti giornalieri gratis
+Cómo ganar puntos|How to earn points|Como ganhar pontos|Comment gagner des points|So bekommst du Punkte|Come guadagnare punti
+Jugando (por tiempo)|Playing (time based)|Jogando (por tempo)|En jouant (selon le temps)|Spielen (nach Zeit)|Giocando (a tempo)
+Daily reward cada 24h|Daily reward every 24h|Recompensa diária a cada 24h|Récompense quotidienne toutes les 24 h|Tägliche Belohnung alle 24 Std.|Ricompensa giornaliera ogni 24h
+Votando en ark-servers.net|Voting on ark-servers.net|Votando em ark-servers.net|En votant sur ark-servers.net|Abstimmen auf ark-servers.net|Votando su ark-servers.net
+Donación al servidor|Donating to the server|Doação ao servidor|Un don au serveur|Spende an den Server|Donazione al server
+Leyenda|Key|Legenda|Légende|Legende|Legenda
+Hembra|Female|Fêmea|Femelle|Weiblich|Femmina
+Macho|Male|Macho|Mâle|Männlich|Maschio
+Mutado/Castrado|Mutated/Neutered|Mutado/Castrado|Muté/Castré|Mutiert/Kastriert|Mutato/Castrato
+Contenido DLC|DLC content|Conteúdo DLC|Contenu DLC|DLC-Inhalt|Contenuto DLC
+Buscar dino... (ej: rex, wyvern, giga)|Search dinos... (e.g. rex, wyvern, giga)|Buscar dino... (ex.: rex, wyvern, giga)|Chercher un dino... (ex. : rex, wyvern, giga)|Dino suchen... (z. B. rex, wyvern, giga)|Cerca un dino... (es: rex, wyvern, giga)
+COPIAR|COPY|COPIAR|COPIER|KOPIEREN|COPIA
+No se encontraron dinos con ese filtro.|No dinos match that search.|Nenhum dino encontrado com esse filtro.|Aucun dino ne correspond à cette recherche.|Keine passenden Dinos gefunden.|Nessun dino trovato con questo filtro.
+1 dino encontrado|1 dino found|1 dino encontrado|1 dino trouvé|1 Dino gefunden|1 dino trovato
+2 dinos encontrados|2 dinos found|2 dinos encontrados|2 dinos trouvés|2 Dinos gefunden|2 dino trovati
+Elemental De Hielo|Ice Elemental|Elemental de gelo|Élémentaire de glace|Eis-Elementar|Elementale di ghiaccio
+Elemental De Roca|Rock Elemental|Elemental de rocha|Élémentaire de roche|Fels-Elementar|Elementale di roccia
+Wyvern de Fuego|Fire Wyvern|Wyvern de fogo|Wyvern de feu|Feuer-Wyvern|Viverna di fuoco
+Wyvern Eléctrico|Lightning Wyvern|Wyvern de raio|Wyvern de foudre|Blitz-Wyvern|Viverna di fulmine
+Wyvern Veneno|Poison Wyvern|Wyvern de veneno|Wyvern de poison|Gift-Wyvern|Viverna di veleno
+Wyvern Zombie Fuego|Zombie Fire Wyvern|Wyvern zumbi de fogo|Wyvern zombie de feu|Zombie-Feuer-Wyvern|Viverna zombie di fuoco
+Wyvern Zombie Eléctrico|Zombie Lightning Wyvern|Wyvern zumbi de raio|Wyvern zombie de foudre|Zombie-Blitz-Wyvern|Viverna zombie di fulmine
+Wyvern Zombie Veneno|Zombie Poison Wyvern|Wyvern zumbi de veneno|Wyvern zombie de poison|Zombie-Gift-Wyvern|Viverna zombie di veleno
