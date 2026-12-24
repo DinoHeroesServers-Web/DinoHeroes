@@ -1,0 +1,43 @@
+name: DHUsar
+on:
+  push:
+    paths: ["plugin/**", ".github/workflows/dhusar.yml"]
+permissions:
+  contents: write
+jobs:
+  compilar:
+    runs-on: windows-2022
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { repository: ArkServerApi/AsaApi, ref: "2.11", path: api }
+      - name: API 2.11 publicada
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh release download 2.11 -R ArkServerApi/AsaApi -p AsaApi_2.11.zip
+          if ((Get-FileHash AsaApi_2.11.zip).Hash -ne "64F5F1165EF73F3439BBA3794E77E379489167CC385C0AC5C4717CA60AD3E88A") { throw "zip distinto" }
+          Expand-Archive AsaApi_2.11.zip pub
+          Get-ChildItem pub -Recurse -Include *.dll,*.lib | ForEach-Object { "$($_.Length) $($_.FullName)" }
+          vcpkg install fmt:x64-windows-static-md
+          Add-Content $env:GITHUB_ENV "FMT=$env:VCPKG_INSTALLATION_ROOT\installed\x64-windows-static-md\include"
+      - name: Compilar
+        run: |
+          $vs = & "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe" -latest -property installationPath
+          cmd /c "`"$vs\VC\Auxiliary\Build\vcvars64.bat`" >nul && set" | ForEach-Object { $k, $v = $_ -split '=', 2; if ($k) { Set-Item "env:$k" $v } }
+          $dll = (Get-ChildItem pub -Recurse -Filter AsaApi.dll | Select-Object -First 1).FullName
+          $n = dumpbin /nologo /exports $dll | ForEach-Object { if ($_ -match '^\s+\d+\s+[0-9A-F]+\s+[0-9A-F]{8}\s+(\S+)') { $Matches[1] } }
+          "exportados: $($n.Count)"
+          @("LIBRARY AsaApi.dll", "EXPORTS") + $n | Set-Content AsaApi.def
+          lib /nologo /def:AsaApi.def /machine:x64 /out:AsaApi.lib
+          $p = "api\AsaApi\Core\Public"
+          cl /nologo /std:c++20 /O2 /EHsc /MD /LD /permissive- /bigobj /utf-8 /DNDEBUG /D_WINDOWS /D_USRDLL /DUNICODE /D_UNICODE /D_DISABLE_CONSTEXPR_MUTEX_CONSTRUCTOR "/I$p" "/I$p\API" "/I$p\API\ARK" "/I$p\API\UE" "/I$p\Logger" "/I$env:FMT" plugin\DHUsar.cpp /link AsaApi.lib user32.lib advapi32.lib /OUT:DHUsar.dll
+          if ($LASTEXITCODE) { throw "no compila" }
+          dumpbin /nologo /exports /imports DHUsar.dll
+      - name: Publicar
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          $h = (Get-FileHash DHUsar.dll).Hash.ToLower()
+          gh release create "dhusar-${{ github.run_number }}" DHUsar.dll --title "DHUsar ${{ github.run_number }}" --notes "Plugin del boton Usar. sha256 $h"
