@@ -1,3 +1,4 @@
+document.head.append(Object.assign(document.createElement("script"), { src: "idiomas.js" })); // Idiomas de la tienda
 // Boton COPIAR: la tienda va dentro de un marco y algunos navegadores bloquean ahi el portapapeles, asi que hay un segundo metodo
 window.copyCmd = async function (cmd, btn) {
   let ok = false;
