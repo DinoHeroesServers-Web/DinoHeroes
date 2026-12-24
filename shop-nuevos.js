@@ -1,3 +1,14 @@
+// Boton COPIAR: la tienda va dentro de un marco y algunos navegadores bloquean ahi el portapapeles, asi que hay un segundo metodo
+window.copyCmd = async function (cmd, btn) {
+  let ok = false;
+  try { await navigator.clipboard.writeText(cmd); ok = true; } catch {
+    const t = document.createElement("textarea"); t.value = cmd; t.readOnly = true; t.style.cssText = "position:fixed;top:0;left:0;opacity:0"; document.body.append(t); t.select();
+    try { ok = document.execCommand("copy"); } catch {}
+    t.remove(); btn.focus({ preventScroll: true });
+  }
+  btn.textContent = ok ? "✓" : "ERROR"; btn.classList.toggle("copied", ok);
+  setTimeout(() => { btn.textContent = "COPIAR"; btn.classList.remove("copied"); }, 1500);
+};
 // Dinos nuevos de la tienda. Una linea por dino: id|Nombre|icono|precio 225|precio 600|precio 1200|DLC
 const NUEVOS = `
 silvanor|Silvanor|🐉|7000|10000|15000|Dragontopia
